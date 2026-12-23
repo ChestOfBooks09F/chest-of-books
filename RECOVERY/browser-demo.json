@@ -1,0 +1,440 @@
+{
+  "users": [
+    {
+      "_id": "c147d209-ddd0-4e91-a1f5-72d921aa0ae1",
+      "name": "Demo Reader",
+      "email": "demo@bookstore.local",
+      "passwordHash": "$2a$10$BAkNSuJXHdTN.mOv7Q1jo.aRCrS7Aei8qiYYjOgczDQ3m5iUCuMCm",
+      "role": "customer",
+      "addresses": [],
+      "createdAt": "2026-12-12T04:40:07.370Z"
+    },
+    {
+      "_id": "77731d1e-399f-4a53-b79a-8f62cc0243ab",
+      "name": "Demo Admin",
+      "email": "admin@bookstore.local",
+      "passwordHash": "$2a$10$FnmKHKXzrxBaKl1JrHyroO/WF0mcEvENDq1RsV8zFSS1WY23SdaTu",
+      "role": "admin",
+      "addresses": [],
+      "createdAt": "2026-12-12T04:40:07.370Z"
+    },
+    {
+      "_id": "65669e0d-18ff-4e78-a9b6-887b58fbe527",
+      "createdAt": "2026-12-16T14:49:24.193Z",
+      "name": "syed anas",
+      "email": "abc123@gmail.com",
+      "passwordHash": "$2a$12$XnHGDlKRECXix2fz9Sk2VeQG85ANbe9OkHFZO2snBfl2i4WsNpMvq",
+      "role": "customer",
+      "addresses": [
+        {
+          "_id": "f4fdbcba-6890-45ac-bdd8-a4e6fa99c2a5",
+          "recipient": "Anas",
+          "phone": "03354237114",
+          "line1": "Sector RRR",
+          "line2": "fmknbjsdbgfnmvsbhd",
+          "city": "Karachi",
+          "region": "fhkhja",
+          "postalCode": "33432",
+          "country": "Pakistan",
+          "isDefault": true
+        }
+      ],
+      "updatedAt": "2026-12-16T14:50:22.275Z"
+    }
+  ],
+  "books": [
+    {
+      "_id": "800b76f4-1443-4987-b6f0-c4ce69e4a00d",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "category": "Fiction",
+      "description": "The Midnight Library is a carefully selected fiction title from Matt Haig. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg",
+      "price": 1850,
+      "stock": 18,
+      "releaseDate": "2020-08-13",
+      "rating": 4.8,
+      "reviewCount": 43,
+      "popularity": 92,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.173Z"
+    },
+    {
+      "_id": "9af77f3b-7ad8-48db-8692-c60c628f9cfb",
+      "title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "category": "Mystery",
+      "description": "The Thursday Murder Club is a carefully selected mystery title from Richard Osman. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9781984880963-L.jpg",
+      "price": 2200,
+      "stock": 12,
+      "releaseDate": "2020-09-03",
+      "rating": 4.7,
+      "reviewCount": 42,
+      "popularity": 89,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "0059c356-bd8e-4dbb-89a1-a515f61aa3f7",
+      "title": "A Court of Thorns and Roses",
+      "author": "Sarah J. Maas",
+      "category": "Fantasy",
+      "description": "A Court of Thorns and Roses is a carefully selected fantasy title from Sarah J. Maas. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9781619634442-L.jpg",
+      "price": 2450,
+      "stock": 9,
+      "releaseDate": "2015-05-05",
+      "rating": 4.6,
+      "reviewCount": 41,
+      "popularity": 86,
+      "featured": false,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "c70e1111-1043-4315-9f8b-79c3aa23b68b",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self-Help",
+      "description": "Atomic Habits is a carefully selected self-help title from James Clear. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+      "price": 1950,
+      "stock": 24,
+      "releaseDate": "2018-10-16",
+      "rating": 4.9,
+      "reviewCount": 44,
+      "popularity": 97,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z",
+      "updatedAt": "2026-12-16T14:50:25.789Z"
+    },
+    {
+      "_id": "a1861f40-a8a9-432c-8835-0008f24b8b25",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "category": "History",
+      "description": "Educated is a carefully selected history title from Tara Westover. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg",
+      "price": 2100,
+      "stock": 14,
+      "releaseDate": "2018-02-20",
+      "rating": 4.7,
+      "reviewCount": 42,
+      "popularity": 89,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "439f6b34-3b7d-4cde-8d86-7c640dcb5602",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "category": "Science",
+      "description": "Project Hail Mary is a carefully selected science title from Andy Weir. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg",
+      "price": 2650,
+      "stock": 10,
+      "releaseDate": "2021-05-04",
+      "rating": 4.9,
+      "reviewCount": 44,
+      "popularity": 92,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "536f315b-e40f-410e-b06a-84a67c2cc3de",
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "category": "Mystery",
+      "description": "The Silent Patient is a carefully selected mystery title from Alex Michaelides. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+      "price": 1750,
+      "stock": 0,
+      "releaseDate": "2019-02-05",
+      "rating": 4.5,
+      "reviewCount": 40,
+      "popularity": 81,
+      "featured": false,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "9229a117-f7b6-4dd5-9253-e07f4c08cdf1",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Self-Help",
+      "description": "The Psychology of Money is a carefully selected self-help title from Morgan Housel. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+      "price": 1600,
+      "stock": 20,
+      "releaseDate": "2020-09-08",
+      "rating": 4.8,
+      "reviewCount": 43,
+      "popularity": 93,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "17f959dd-3e94-4e29-93ee-002936464b94",
+      "title": "The Song of Achilles",
+      "author": "Madeline Miller",
+      "category": "Fiction",
+      "description": "The Song of Achilles is a carefully selected fiction title from Madeline Miller. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780062060624-L.jpg",
+      "price": 2050,
+      "stock": 8,
+      "releaseDate": "2011-09-20",
+      "rating": 4.8,
+      "reviewCount": 43,
+      "popularity": 89,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "ecdba1cb-2aa8-42dc-952c-4370731c288b",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "description": "Clean Code is a carefully selected technology title from Robert C. Martin. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+      "price": 3200,
+      "stock": 7,
+      "releaseDate": "2008-08-01",
+      "rating": 4.6,
+      "reviewCount": 41,
+      "popularity": 85,
+      "featured": false,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "7c6cef8d-59a6-4086-b272-f879e3f97a2d",
+      "title": "The House in the Cerulean Sea",
+      "author": "TJ Klune",
+      "category": "Fantasy",
+      "description": "The House in the Cerulean Sea is a carefully selected fantasy title from TJ Klune. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9781250217288-L.jpg",
+      "price": 2300,
+      "stock": 11,
+      "releaseDate": "2020-03-17",
+      "rating": 4.7,
+      "reviewCount": 42,
+      "popularity": 88,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "c1faa6e4-2bcb-437d-a355-0f54971ca217",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "category": "History",
+      "description": "Sapiens is a carefully selected history title from Yuval Noah Harari. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",
+      "price": 2550,
+      "stock": 16,
+      "releaseDate": "2011-01-01",
+      "rating": 4.7,
+      "reviewCount": 42,
+      "popularity": 90,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "b012353f-9ef3-4611-819b-5b16f95ed4c2",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "description": "The Alchemist is a carefully selected fiction title from Paulo Coelho. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg",
+      "price": 1450,
+      "stock": 21,
+      "releaseDate": "1988-01-01",
+      "rating": 4.6,
+      "reviewCount": 41,
+      "popularity": 90,
+      "featured": false,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "689a55d6-f880-4631-ac58-4feed192c0f1",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Self-Help",
+      "description": "Deep Work is a carefully selected self-help title from Cal Newport. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+      "price": 1800,
+      "stock": 13,
+      "releaseDate": "2016-01-05",
+      "rating": 4.5,
+      "reviewCount": 40,
+      "popularity": 85,
+      "featured": false,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "6e1896f7-c5ea-470f-8740-955a8b8a6cff",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "category": "Fantasy",
+      "description": "The Hobbit is a carefully selected fantasy title from J.R.R. Tolkien. Discover a memorable story and add a new favorite to your reading shelf.",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+      "price": 1700,
+      "stock": 17,
+      "releaseDate": "1937-09-21",
+      "rating": 4.9,
+      "reviewCount": 44,
+      "popularity": 94,
+      "featured": true,
+      "createdAt": "2026-12-12T04:40:07.174Z"
+    },
+    {
+      "_id": "f59af2f6-4e7f-4b89-adb9-9eaff17de8db",
+      "createdAt": "2026-12-16T15:00:17.569Z",
+      "title": "Harry Potter",
+      "author": "J.K Rowling",
+      "category": "Fantasy",
+      "price": 1980,
+      "stock": 55,
+      "description": "Harry Potter's summer has included the worst birthday ever, doomy warnings from a house-elf called Dobby...",
+      "coverUrl": "https://res.cloudinary.com/bloomsbury-atlas/image/upload/w_148,c_scale,dpr_1.5/jackets/9781408855669.jpg",
+      "releaseDate": "2026-12-16",
+      "rating": 0,
+      "popularity": 0,
+      "featured": false
+    },
+    {
+      "_id": "771b2ba7-61aa-4368-a148-25ca7b289c71",
+      "createdAt": "2026-12-18T15:14:18.256Z",
+      "title": "Diary of a wimpy kid: fight or flight",
+      "author": "Jeff Kinney",
+      "category": "Fantasy",
+      "publisher": "Puffin UK",
+      "isbn": "'9780241745212",
+      "price": 2876,
+      "stock": 5,
+      "description": "When the going gets tough, what's a wimpy kid to do?\n\nNobody knows how to survive the rough and tumble halls of middle school better than Greg Heffley. In fact, he's got a three-ring binder chock-full of notes on his school's biggest bullies―along with his hard-earned strategies for how to outsmart them.\n\nBut when Greg's binder falls into the wrong hands, his world starts to unravel. Now it's a race against time before the bullies discover the identity of the person behind it.\n\nGreg has learned to roll with the punches, but now he's backed into a corner with no good options. Will he throw in the towel, or go down swinging? One thing's for sure―Fight or Flight is a knockout!",
+      "coverUrl": "https://libertybooks.com/cdn/shop/files/9780241745212.jpg?v=1792588350",
+      "releaseDate": "2026-12-18",
+      "rating": 0,
+      "popularity": 0,
+      "featured": true
+    }
+  ],
+  "categories": [
+    {
+      "_id": "455261c6-e1bb-4692-adc0-b60f191448d9",
+      "name": "Fiction",
+      "slug": "fiction",
+      "description": "Explore our fiction collection."
+    },
+    {
+      "_id": "79abadf1-7c98-44a7-9db9-4df0bf214f5e",
+      "name": "Mystery",
+      "slug": "mystery",
+      "description": "Explore our mystery collection."
+    },
+    {
+      "_id": "3f4a4b34-84b9-4add-a042-648225257b8b",
+      "name": "Fantasy",
+      "slug": "fantasy",
+      "description": "Explore our fantasy collection."
+    },
+    {
+      "_id": "424c7dc0-563c-4b1e-bba9-333cff0c53cf",
+      "name": "Science",
+      "slug": "science",
+      "description": "Explore our science collection."
+    },
+    {
+      "_id": "f5c15052-60fb-4b52-a3e2-04dde075fe9e",
+      "name": "History",
+      "slug": "history",
+      "description": "Explore our history collection."
+    },
+    {
+      "_id": "3411f891-96f0-41ed-b985-3bb08131df26",
+      "name": "Self-Help",
+      "slug": "self-help",
+      "description": "Explore our self-help collection."
+    },
+    {
+      "_id": "809a7162-3e27-42a0-80ad-e85150958883",
+      "name": "Technology",
+      "slug": "technology",
+      "description": "Explore our technology collection."
+    }
+  ],
+  "carts": [
+    {
+      "_id": "5c6714b5-c7f5-418f-89d9-8e26a3d70621",
+      "createdAt": "2026-12-16T14:49:24.277Z",
+      "userId": "65669e0d-18ff-4e78-a9b6-887b58fbe527",
+      "items": [],
+      "updatedAt": "2026-12-16T14:50:25.877Z"
+    }
+  ],
+  "wishlists": [],
+  "orders": [
+    {
+      "_id": "11bd8881-f724-4e55-991f-74b056dab7a1",
+      "createdAt": "2026-12-16T14:50:25.833Z",
+      "orderNumber": "BK-MXQ8Z6AX-5C5E",
+      "userId": "65669e0d-18ff-4e78-a9b6-887b58fbe527",
+      "customerName": "syed anas",
+      "customerEmail": "abc123@gmail.com",
+      "address": {
+        "_id": "f4fdbcba-6890-45ac-bdd8-a4e6fa99c2a5",
+        "recipient": "Anas",
+        "phone": "03354237114",
+        "line1": "Sector RRR",
+        "line2": "fmknbjsdbgfnmvsbhd",
+        "city": "Karachi",
+        "region": "fhkhja",
+        "postalCode": "33432",
+        "country": "Pakistan",
+        "isDefault": true
+      },
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "bookId": "c70e1111-1043-4315-9f8b-79c3aa23b68b",
+          "title": "Atomic Habits",
+          "author": "James Clear",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+          "unitPrice": 1950,
+          "quantity": 1,
+          "lineTotal": 1950
+        }
+      ],
+      "subtotal": 1950,
+      "deliveryFee": 0,
+      "total": 1950,
+      "status": "Delivered",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "at": "2026-12-16T14:50:25.833Z"
+        },
+        {
+          "status": "Confirmed",
+          "at": "2026-12-16T14:51:15.380Z",
+          "note": ""
+        },
+        {
+          "status": "Processing",
+          "at": "2026-12-16T14:52:19.450Z",
+          "note": ""
+        },
+        {
+          "status": "Out for Delivery",
+          "at": "2026-12-16T14:52:28.818Z",
+          "note": ""
+        },
+        {
+          "status": "Delivered",
+          "at": "2026-12-16T14:52:41.491Z",
+          "note": ""
+        }
+      ],
+      "updatedAt": "2026-12-16T14:52:41.491Z"
+    }
+  ],
+  "reviews": []
+}

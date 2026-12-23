@@ -1,5 +1,5 @@
 import app from '../src/server.js';
-import { connectStore } from '../src/services/store.js';
+import { connectStore } from '../services/store.js';
 
 // Reuse the MongoDB connection across warm invocations on the same instance.
 const globalForStore = globalThis;

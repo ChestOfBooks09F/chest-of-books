@@ -2,8 +2,8 @@ import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import mongoose from 'mongoose';
-import { config } from './config/env.js';
-import { connectStore } from './services/store.js';
+import { config } from '../config/env.js';
+import { connectStore } from '../services/store.js';
 import { router } from './routes/api.js';
 import { errorHandler, notFound } from './middleware/errors.js';
 
@@ -34,8 +34,11 @@ const start = async () => {
   process.on('SIGTERM', close);
 };
 
-// On Vercel the Express app is exported as a serverless function (api/index.js)
-// instead of listening on a port.
-if (process.env.NODE_ENV !== 'test' && !process.env.VERCEL) start().catch((error) => { console.error(error); process.exit(1); });
+if (process.env.NODE_ENV !== 'test' && !process.env.VERCEL) {
+  start().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}
 
 export default app;

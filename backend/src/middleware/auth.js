@@ -1,6 +1,6 @@
 import jwt from 'jsonwebtoken';
-import { config } from '../config/env.js';
-import { findOne } from '../services/store.js';
+import { config } from '../../config/env.js';
+import { findOne } from '../../services/store.js';
 
 export async function authenticate(req, res, next) {
   try {

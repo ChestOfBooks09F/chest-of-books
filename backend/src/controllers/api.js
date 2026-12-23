@@ -2,8 +2,8 @@ import { randomBytes, randomUUID } from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import nodemailer from 'nodemailer';
-import { config } from '../config/env.js';
-import { all, byId, findOne, insert, remove, update, withStoreWrite } from '../services/store.js';
+import { config } from '../../config/env.js';
+import { all, byId, findOne, insert, remove, update, withStoreWrite } from '../../services/store.js';
 import { cleanUser, HttpError, requireValue } from '../utils/errors.js';
 import { validateAddress, validateBook, validateQuantity } from '../validators/inputs.js';
 

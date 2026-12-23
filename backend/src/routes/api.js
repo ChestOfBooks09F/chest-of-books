@@ -3,7 +3,7 @@ import rateLimit from 'express-rate-limit';
 import * as api from '../controllers/api.js';
 import { authenticate, requireAdmin } from '../middleware/auth.js';
 import { asyncHandler } from '../utils/errors.js';
-import { storageInfo } from '../services/store.js';
+import { storageInfo } from '../../services/store.js';
 
 export const router = Router();
 const use = (handler) => asyncHandler(handler);
